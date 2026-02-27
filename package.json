@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@clerk/clerk-react": "^5.31.9",
-    "@clerk/nextjs": "^6.21.0",
+    "@clerk/nextjs": "^6.23.3",
     "@hookform/resolvers": "^5.0.1",
     "@liveblocks/client": "^2.24.3",
     "@liveblocks/node": "^2.24.3",
